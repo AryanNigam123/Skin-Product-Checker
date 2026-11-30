@@ -1,0 +1,56 @@
+{
+  "SRC_EU_1223": {
+    "title": "Regulation (EC) No 1223/2009 on cosmetic products (EU)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+    "publisher": "EUR-Lex",
+    "reviewed": true
+  },
+  "SRC_EU_2023_1545": {
+    "title": "Commission Regulation (EU) 2023/1545 - labelling of fragrance allergens",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/1545/oj",
+    "publisher": "EUR-Lex",
+    "reviewed": true
+  },
+  "SRC_COSING": {
+    "title": "CosIng - EU cosmetic ingredient database (function reference)",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en",
+    "publisher": "European Commission",
+    "reviewed": false
+  },
+  "SRC_AAD": {
+    "title": "American Academy of Dermatology - skin care guidance",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets",
+    "publisher": "AAD",
+    "reviewed": false
+  },
+  "SRC_AAD_ACNE": {
+    "title": "American Academy of Dermatology - acne",
+    "url": "https://www.aad.org/public/diseases/acne",
+    "publisher": "AAD",
+    "reviewed": false
+  },
+  "SRC_ACOG": {
+    "title": "American College of Obstetricians and Gynecologists",
+    "url": "https://www.acog.org",
+    "publisher": "ACOG",
+    "reviewed": false
+  },
+  "SRC_FDA": {
+    "title": "US FDA - Cosmetics",
+    "url": "https://www.fda.gov/cosmetics",
+    "publisher": "FDA",
+    "reviewed": false
+  },
+  "SRC_OBF": {
+    "title": "Open Beauty Facts (crowdsourced product data)",
+    "url": "https://world.openbeautyfacts.org",
+    "publisher": "Open Beauty Facts",
+    "reviewed": true
+  },
+  "USER_PROFILE": {
+    "title": "Your declared allergy / skin profile",
+    "url": null,
+    "publisher": "You",
+    "reviewed": true
+  }
+}

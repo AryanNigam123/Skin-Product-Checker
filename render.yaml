@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: skincare-checker
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: MAX_LLM_CALLS_PER_SESSION
+        value: "10"

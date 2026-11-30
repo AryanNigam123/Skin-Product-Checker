@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    image: skincare-checker:latest
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

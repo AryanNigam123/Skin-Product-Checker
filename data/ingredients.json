@@ -1,0 +1,993 @@
+[
+ {
+  "id": "water",
+  "inci": "Aqua",
+  "aliases": [
+   "water",
+   "eau",
+   "aqua water",
+   "aqua water eau",
+   "aqua/water/eau",
+   "purified water",
+   "deionized water"
+  ],
+  "categories": [],
+  "function": "solvent",
+  "note": "Main solvent in most formulas.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "glycerin",
+  "inci": "Glycerin",
+  "aliases": [
+   "glycerine",
+   "glycerol"
+  ],
+  "categories": [],
+  "function": "humectant",
+  "note": "Draws water into the skin surface; widely used and generally well tolerated.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "butylene_glycol",
+  "inci": "Butylene Glycol",
+  "aliases": [],
+  "categories": [],
+  "function": "solvent / humectant",
+  "note": "Helps other ingredients dissolve and feel smoother on skin.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "propylene_glycol",
+  "inci": "Propylene Glycol",
+  "aliases": [],
+  "categories": [],
+  "function": "solvent / humectant",
+  "note": "Common solvent and humectant; can irritate a minority of sensitive people.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "niacinamide",
+  "inci": "Niacinamide",
+  "aliases": [
+   "nicotinamide",
+   "vitamin b3"
+  ],
+  "categories": [
+   "niacinamide"
+  ],
+  "function": "skin-conditioning",
+  "note": "Vitamin B3 form used for barrier support and uneven tone; usually well tolerated.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "sodium_hyaluronate",
+  "inci": "Sodium Hyaluronate",
+  "aliases": [
+   "hyaluronic acid",
+   "sodium hyaluronate (hyaluronic acid)"
+  ],
+  "categories": [],
+  "function": "humectant",
+  "note": "Salt form of hyaluronic acid that holds water at the skin surface.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "panthenol",
+  "inci": "Panthenol",
+  "aliases": [
+   "dexpanthenol",
+   "provitamin b5",
+   "vitamin b5"
+  ],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "Provitamin B5; soothing and moisturising.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "allantoin",
+  "inci": "Allantoin",
+  "aliases": [],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "Soothing, skin-conditioning ingredient.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "tocopherol",
+  "inci": "Tocopherol",
+  "aliases": [
+   "vitamin e",
+   "d-alpha tocopherol",
+   "alpha tocopherol"
+  ],
+  "categories": [],
+  "function": "antioxidant",
+  "note": "Vitamin E; antioxidant that also protects oils in the formula.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "tocopheryl_acetate",
+  "inci": "Tocopheryl Acetate",
+  "aliases": [
+   "vitamin e acetate"
+  ],
+  "categories": [],
+  "function": "antioxidant",
+  "note": "Ester form of vitamin E; more stable than tocopherol.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "ascorbic_acid",
+  "inci": "Ascorbic Acid",
+  "aliases": [
+   "l-ascorbic acid",
+   "vitamin c",
+   "l ascorbic acid"
+  ],
+  "categories": [
+   "vitamin_c",
+   "ascorbic_acid"
+  ],
+  "function": "antioxidant",
+  "note": "L-ascorbic acid (pure vitamin C). Works best at low pH, is unstable, and can sting or irritate some skin.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "sodium_ascorbyl_phosphate",
+  "inci": "Sodium Ascorbyl Phosphate",
+  "aliases": [
+   "sap"
+  ],
+  "categories": [
+   "vitamin_c"
+  ],
+  "function": "antioxidant",
+  "note": "A more stable vitamin C derivative; generally gentler than L-ascorbic acid.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "ascorbyl_glucoside",
+  "inci": "Ascorbyl Glucoside",
+  "aliases": [],
+  "categories": [
+   "vitamin_c"
+  ],
+  "function": "antioxidant",
+  "note": "A stable vitamin C derivative.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "magnesium_ascorbyl_phosphate",
+  "inci": "Magnesium Ascorbyl Phosphate",
+  "aliases": [
+   "map"
+  ],
+  "categories": [
+   "vitamin_c"
+  ],
+  "function": "antioxidant",
+  "note": "A stable, water-soluble vitamin C derivative.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "retinol",
+  "inci": "Retinol",
+  "aliases": [
+   "vitamin a"
+  ],
+  "categories": [
+   "retinoid"
+  ],
+  "function": "skin-conditioning",
+  "note": "A vitamin A form used for texture and fine lines. Commonly causes dryness and irritation at first and increases sun sensitivity; usually introduced gradually with daily sunscreen.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "retinal",
+  "inci": "Retinal",
+  "aliases": [
+   "retinaldehyde",
+   "retinal (retinaldehyde)"
+  ],
+  "categories": [
+   "retinoid"
+  ],
+  "function": "skin-conditioning",
+  "note": "A vitamin A form one step from retinoic acid; effects and irritation are similar to or stronger than retinol.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "retinyl_palmitate",
+  "inci": "Retinyl Palmitate",
+  "aliases": [
+   "vitamin a palmitate"
+  ],
+  "categories": [
+   "retinoid_ester"
+  ],
+  "function": "skin-conditioning",
+  "note": "A retinyl ester. Much weaker than retinol and not the same ingredient, so it is not covered by the retinoid rules here.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "tretinoin",
+  "inci": "Tretinoin",
+  "aliases": [
+   "retinoic acid",
+   "all-trans retinoic acid"
+  ],
+  "categories": [
+   "retinoid"
+  ],
+  "function": "drug",
+  "note": "Retinoic acid. A prescription medicine in many countries; use under medical supervision.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "adapalene",
+  "inci": "Adapalene",
+  "aliases": [],
+  "categories": [
+   "retinoid"
+  ],
+  "function": "drug",
+  "note": "A synthetic retinoid sold over the counter in some countries and by prescription in others; commonly used for acne.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "glycolic_acid",
+  "inci": "Glycolic Acid",
+  "aliases": [],
+  "categories": [
+   "aha"
+  ],
+  "function": "exfoliant",
+  "note": "The smallest AHA; exfoliates the skin surface. Can sting, irritate, and increase sun sensitivity.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "lactic_acid",
+  "inci": "Lactic Acid",
+  "aliases": [],
+  "categories": [
+   "aha"
+  ],
+  "function": "exfoliant",
+  "note": "An AHA that is often milder than glycolic acid; also a humectant at low levels.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "mandelic_acid",
+  "inci": "Mandelic Acid",
+  "aliases": [],
+  "categories": [
+   "aha"
+  ],
+  "function": "exfoliant",
+  "note": "A larger-molecule AHA that penetrates more slowly and is often chosen for sensitive skin.",
+  "source": "SRC_AAD"
+ },
+ {
+  "id": "salicylic_acid",
+  "inci": "Salicylic Acid",
+  "aliases": [
+   "beta hydroxy acid",
+   "bha"
+  ],
+  "categories": [
+   "bha"
+  ],
+  "function": "exfoliant",
+  "note": "An oil-soluble BHA used for blemish-prone skin. Chemically related to aspirin, so people with salicylate sensitivity usually avoid it.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "azelaic_acid",
+  "inci": "Azelaic Acid",
+  "aliases": [],
+  "categories": [
+   "azelaic"
+  ],
+  "function": "skin-conditioning",
+  "note": "Used for acne and redness; may tingle or itch at first.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "benzoyl_peroxide",
+  "inci": "Benzoyl Peroxide",
+  "aliases": [
+   "bpo"
+  ],
+  "categories": [
+   "benzoyl_peroxide"
+  ],
+  "function": "antimicrobial",
+  "note": "An acne ingredient that can dry and irritate skin and bleaches fabrics and hair.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "citric_acid",
+  "inci": "Citric Acid",
+  "aliases": [],
+  "categories": [
+   "ph_adjuster"
+  ],
+  "function": "pH adjuster",
+  "note": "Mostly used in small amounts to adjust pH.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "sodium_hydroxide",
+  "inci": "Sodium Hydroxide",
+  "aliases": [],
+  "categories": [
+   "ph_adjuster"
+  ],
+  "function": "pH adjuster",
+  "note": "Used in tiny amounts to adjust pH; not left as free alkali in finished products.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "phenoxyethanol",
+  "inci": "Phenoxyethanol",
+  "aliases": [],
+  "categories": [],
+  "function": "preservative",
+  "note": "A widely used preservative, restricted to a maximum concentration in the EU.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "ethylhexylglycerin",
+  "inci": "Ethylhexylglycerin",
+  "aliases": [],
+  "categories": [],
+  "function": "preservative booster",
+  "note": "Skin-conditioning agent that boosts preservatives.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "caprylyl_glycol",
+  "inci": "Caprylyl Glycol",
+  "aliases": [],
+  "categories": [],
+  "function": "humectant / preservative booster",
+  "note": "Humectant that also helps preserve the formula.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "sodium_benzoate",
+  "inci": "Sodium Benzoate",
+  "aliases": [],
+  "categories": [],
+  "function": "preservative",
+  "note": "A common preservative that works best at low pH.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "potassium_sorbate",
+  "inci": "Potassium Sorbate",
+  "aliases": [],
+  "categories": [],
+  "function": "preservative",
+  "note": "A common preservative.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "disodium_edta",
+  "inci": "Disodium EDTA",
+  "aliases": [
+   "edta"
+  ],
+  "categories": [],
+  "function": "chelating agent",
+  "note": "Binds metal ions to keep the formula stable.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "parfum",
+  "inci": "Parfum",
+  "aliases": [
+   "fragrance",
+   "perfume",
+   "aroma",
+   "parfum (fragrance)",
+   "fragrance/parfum",
+   "parfum/fragrance"
+  ],
+  "categories": [
+   "fragrance"
+  ],
+  "function": "fragrance",
+  "note": "A fragrance blend. Individual components generally do not have to be listed unless they are on the regulated allergen list, so a bare 'Parfum' can hide substances you react to.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "alcohol_denat",
+  "inci": "Alcohol Denat.",
+  "aliases": [
+   "denatured alcohol",
+   "sd alcohol 40-b",
+   "sd alcohol",
+   "alcohol",
+   "ethanol"
+  ],
+  "categories": [
+   "alcohol_drying"
+  ],
+  "function": "solvent",
+  "note": "Ethanol made undrinkable. Evaporates quickly and can feel drying or stinging for some skin types.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "cetearyl_alcohol",
+  "inci": "Cetearyl Alcohol",
+  "aliases": [],
+  "categories": [],
+  "function": "emollient / emulsifier",
+  "note": "A fatty alcohol that softens skin; unlike drying alcohols it is not an irritant for most people.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "cetyl_alcohol",
+  "inci": "Cetyl Alcohol",
+  "aliases": [],
+  "categories": [],
+  "function": "emollient",
+  "note": "A fatty alcohol used for texture and softness.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "stearic_acid",
+  "inci": "Stearic Acid",
+  "aliases": [],
+  "categories": [],
+  "function": "emulsifier",
+  "note": "A fatty acid used for texture and emulsifying.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "dimethicone",
+  "inci": "Dimethicone",
+  "aliases": [],
+  "categories": [],
+  "function": "occlusive / skin-conditioning",
+  "note": "A silicone that smooths skin and reduces water loss.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "squalane",
+  "inci": "Squalane",
+  "aliases": [
+   "squalene"
+  ],
+  "categories": [],
+  "function": "emollient",
+  "note": "Lightweight emollient similar to a component of skin oils.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "caprylic_capric_triglyceride",
+  "inci": "Caprylic/Capric Triglyceride",
+  "aliases": [
+   "caprylic capric triglyceride"
+  ],
+  "categories": [],
+  "function": "emollient",
+  "note": "Lightweight coconut-derived emollient.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "shea_butter",
+  "inci": "Butyrospermum Parkii Butter",
+  "aliases": [
+   "shea butter",
+   "butyrospermum parkii (shea) butter"
+  ],
+  "categories": [],
+  "function": "emollient",
+  "note": "Rich plant butter that softens skin.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "ceramide_np",
+  "inci": "Ceramide NP",
+  "aliases": [
+   "ceramide 3"
+  ],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "A skin-identical lipid that supports the skin barrier.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "cholesterol",
+  "inci": "Cholesterol",
+  "aliases": [],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "A barrier lipid often paired with ceramides.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "xanthan_gum",
+  "inci": "Xanthan Gum",
+  "aliases": [],
+  "categories": [],
+  "function": "thickener",
+  "note": "Natural-gum thickener.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "carbomer",
+  "inci": "Carbomer",
+  "aliases": [],
+  "categories": [],
+  "function": "thickener",
+  "note": "Polymer used to thicken gels and creams.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "zinc_oxide",
+  "inci": "Zinc Oxide",
+  "aliases": [
+   "ci 77947"
+  ],
+  "categories": [
+   "uv_filter"
+  ],
+  "function": "UV filter",
+  "note": "A mineral sunscreen filter.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "titanium_dioxide",
+  "inci": "Titanium Dioxide",
+  "aliases": [
+   "ci 77891"
+  ],
+  "categories": [
+   "uv_filter"
+  ],
+  "function": "UV filter / colorant",
+  "note": "A mineral sunscreen filter and white pigment.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "green_tea_extract",
+  "inci": "Camellia Sinensis Leaf Extract",
+  "aliases": [
+   "green tea extract",
+   "camellia sinensis extract"
+  ],
+  "categories": [],
+  "function": "antioxidant",
+  "note": "Plant extract used as an antioxidant and soothing agent.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "aloe",
+  "inci": "Aloe Barbadensis Leaf Juice",
+  "aliases": [
+   "aloe vera",
+   "aloe barbadensis leaf extract",
+   "aloe vera juice"
+  ],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "Soothing, water-based plant juice.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "centella",
+  "inci": "Centella Asiatica Extract",
+  "aliases": [
+   "cica",
+   "centella asiatica leaf extract",
+   "gotu kola extract"
+  ],
+  "categories": [],
+  "function": "skin-conditioning",
+  "note": "Plant extract used for soothing; occasionally a contact allergen.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "petrolatum",
+  "inci": "Petrolatum",
+  "aliases": [
+   "petroleum jelly"
+  ],
+  "categories": [],
+  "function": "occlusive",
+  "note": "Highly effective occlusive that reduces water loss.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "mineral_oil",
+  "inci": "Paraffinum Liquidum",
+  "aliases": [
+   "mineral oil"
+  ],
+  "categories": [],
+  "function": "occlusive / emollient",
+  "note": "Cosmetic-grade mineral oil; an occlusive emollient.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "urea",
+  "inci": "Urea",
+  "aliases": [],
+  "categories": [],
+  "function": "humectant / keratolytic",
+  "note": "Humectant at low levels; softens thickened skin at higher levels.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "tea_tree_oil",
+  "inci": "Melaleuca Alternifolia Leaf Oil",
+  "aliases": [
+   "tea tree oil",
+   "melaleuca alternifolia oil"
+  ],
+  "categories": [
+   "essential_oil"
+  ],
+  "function": "fragrance / antimicrobial",
+  "note": "An essential oil. Essential oils contain naturally occurring fragrance allergens and can sensitise skin, particularly when oxidised.",
+  "source": "SRC_AAD_ACNE"
+ },
+ {
+  "id": "lavender_oil",
+  "inci": "Lavandula Angustifolia Oil",
+  "aliases": [
+   "lavender oil",
+   "lavandula angustifolia (lavender) oil"
+  ],
+  "categories": [
+   "essential_oil"
+  ],
+  "function": "fragrance",
+  "note": "An essential oil rich in linalool; a common fragrance-allergy trigger.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "sodium_pca",
+  "inci": "Sodium PCA",
+  "aliases": [],
+  "categories": [],
+  "function": "humectant",
+  "note": "Natural moisturising factor component.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "sodium_lauryl_sulfate",
+  "inci": "Sodium Lauryl Sulfate",
+  "aliases": [
+   "sls"
+  ],
+  "categories": [],
+  "function": "surfactant",
+  "note": "A strong cleansing agent that can dry or irritate skin for some people.",
+  "source": "SRC_COSING"
+ },
+ {
+  "id": "amyl_cinnamal",
+  "inci": "Amyl Cinnamal",
+  "aliases": [
+   "alpha-amylcinnamaldehyde",
+   "amylcinnamal"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Amyl Cinnamal is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "amylcinnamyl_alcohol",
+  "inci": "Amylcinnamyl Alcohol",
+  "aliases": [
+   "amyl cinnamyl alcohol"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Amylcinnamyl Alcohol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "anise_alcohol",
+  "inci": "Anise Alcohol",
+  "aliases": [
+   "anisyl alcohol"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Anise Alcohol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "benzyl_alcohol",
+  "inci": "Benzyl Alcohol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Benzyl Alcohol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products. It is also used as a preservative and solvent.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "benzyl_benzoate",
+  "inci": "Benzyl Benzoate",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Benzyl Benzoate is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "benzyl_cinnamate",
+  "inci": "Benzyl Cinnamate",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Benzyl Cinnamate is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "benzyl_salicylate",
+  "inci": "Benzyl Salicylate",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Benzyl Salicylate is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "butylphenyl_methylpropional",
+  "inci": "Butylphenyl Methylpropional",
+  "aliases": [
+   "bmhca",
+   "lilial"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Butylphenyl Methylpropional is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products. It has since been banned in EU cosmetics, so it mainly appears on older or non-EU products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "cinnamal",
+  "inci": "Cinnamal",
+  "aliases": [
+   "cinnamaldehyde"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Cinnamal is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "cinnamyl_alcohol",
+  "inci": "Cinnamyl Alcohol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Cinnamyl Alcohol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "citral",
+  "inci": "Citral",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Citral is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "citronellol",
+  "inci": "Citronellol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Citronellol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "coumarin",
+  "inci": "Coumarin",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Coumarin is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "eugenol",
+  "inci": "Eugenol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Eugenol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "farnesol",
+  "inci": "Farnesol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Farnesol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "geraniol",
+  "inci": "Geraniol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Geraniol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "hexyl_cinnamal",
+  "inci": "Hexyl Cinnamal",
+  "aliases": [
+   "alpha-hexylcinnamaldehyde",
+   "hexyl cinnamaldehyde"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Hexyl Cinnamal is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "hydroxycitronellal",
+  "inci": "Hydroxycitronellal",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Hydroxycitronellal is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "hicc",
+  "inci": "Hydroxyisohexyl 3-Cyclohexene Carboxaldehyde",
+  "aliases": [
+   "hicc",
+   "lyral"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Hydroxyisohexyl 3-Cyclohexene Carboxaldehyde is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products. It has since been banned in EU cosmetics, so it mainly appears on older or non-EU products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "isoeugenol",
+  "inci": "Isoeugenol",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Isoeugenol is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "alpha_isomethyl_ionone",
+  "inci": "Alpha-Isomethyl Ionone",
+  "aliases": [
+   "isomethyl ionone"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Alpha-Isomethyl Ionone is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "limonene",
+  "inci": "Limonene",
+  "aliases": [
+   "d-limonene",
+   "dl-limonene"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Limonene is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "linalool",
+  "inci": "Linalool",
+  "aliases": [],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Linalool is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "methyl_2_octynoate",
+  "inci": "Methyl 2-Octynoate",
+  "aliases": [
+   "methyl heptine carbonate"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Methyl 2-Octynoate is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "evernia_prunastri",
+  "inci": "Evernia Prunastri Extract",
+  "aliases": [
+   "oakmoss",
+   "oakmoss extract",
+   "evernia prunastri (oakmoss) extract"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Evernia Prunastri Extract is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ },
+ {
+  "id": "evernia_furfuracea",
+  "inci": "Evernia Furfuracea Extract",
+  "aliases": [
+   "treemoss",
+   "tree moss extract",
+   "evernia furfuracea (treemoss) extract"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "function": "fragrance component",
+  "note": "Evernia Furfuracea Extract is one of the classic EU fragrance allergens that must be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products.",
+  "source": "SRC_EU_1223"
+ }
+]

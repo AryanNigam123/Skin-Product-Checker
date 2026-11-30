@@ -1,0 +1,210 @@
+{
+ "category_groups": {
+  "fragrance": [
+   "fragrance",
+   "eu_allergen",
+   "essential_oil"
+  ],
+  "parfum": [
+   "fragrance",
+   "eu_allergen",
+   "essential_oil"
+  ],
+  "essential oil": [
+   "essential_oil"
+  ],
+  "essential oils": [
+   "essential_oil"
+  ],
+  "retinoid": [
+   "retinoid"
+  ],
+  "retinoids": [
+   "retinoid"
+  ],
+  "aha": [
+   "aha"
+  ],
+  "bha": [
+   "bha"
+  ],
+  "alcohol": [
+   "alcohol_drying"
+  ],
+  "drying alcohol": [
+   "alcohol_drying"
+  ]
+ },
+ "rules": [
+  {
+   "id": "R1",
+   "type": "no_layer",
+   "title": "Retinoid + AHA",
+   "a": "retinoid",
+   "b": "aha",
+   "severity": "caution",
+   "source": "SRC_AAD",
+   "message": "{a} (retinoid) and {b} (AHA exfoliant) are commonly advised not to be layered; together they can increase dryness, peeling and irritation."
+  },
+  {
+   "id": "R2",
+   "type": "no_layer",
+   "title": "Retinoid + BHA",
+   "a": "retinoid",
+   "b": "bha",
+   "severity": "caution",
+   "source": "SRC_AAD",
+   "message": "{a} (retinoid) and {b} (BHA exfoliant) are commonly advised not to be layered; together they can increase dryness and irritation."
+  },
+  {
+   "id": "R3",
+   "type": "no_layer",
+   "title": "Retinoid + benzoyl peroxide",
+   "a": "retinoid",
+   "b": "benzoyl_peroxide",
+   "severity": "caution",
+   "source": "SRC_AAD_ACNE",
+   "message": "{a} (retinoid) and {b} are often advised not to be layered: both are drying, and benzoyl peroxide can degrade some retinoids such as tretinoin."
+  },
+  {
+   "id": "R4",
+   "type": "no_layer",
+   "title": "AHA + BHA",
+   "a": "aha",
+   "b": "bha",
+   "severity": "caution",
+   "source": "SRC_AAD",
+   "message": "{a} (AHA) and {b} (BHA) are both exfoliating acids; using both together can over-exfoliate and irritate."
+  },
+  {
+   "id": "R5",
+   "type": "no_layer",
+   "title": "Benzoyl peroxide + L-ascorbic acid",
+   "a": "benzoyl_peroxide",
+   "b": "ascorbic_acid",
+   "severity": "caution",
+   "source": "SRC_AAD_ACNE",
+   "message": "{a} can oxidise {b} (L-ascorbic acid), reducing its effect; they are usually used at different times."
+  },
+  {
+   "id": "R6",
+   "type": "no_layer",
+   "title": "Niacinamide + L-ascorbic acid (contested)",
+   "a": "niacinamide",
+   "b": "ascorbic_acid",
+   "severity": "info",
+   "source": "SRC_AAD",
+   "message": "{a} with {b}: older advice said not to combine these, but many sources now consider it fine for most people. Shown for completeness."
+  },
+  {
+   "id": "R7",
+   "type": "no_layer",
+   "title": "Retinoid + L-ascorbic acid",
+   "a": "retinoid",
+   "b": "ascorbic_acid",
+   "severity": "info",
+   "source": "SRC_AAD",
+   "message": "{a} and {b} are often split between night and morning to limit irritation; this is a convention, not a strict rule."
+  },
+  {
+   "id": "R10",
+   "type": "notice",
+   "title": "Listed fragrance allergen",
+   "category": "eu_allergen",
+   "severity": "info",
+   "source": "SRC_EU_2023_1545",
+   "message": "{items} is on the EU list of fragrance allergens that must be declared on labels. It can trigger reactions in people allergic to it."
+  },
+  {
+   "id": "R11",
+   "type": "notice",
+   "title": "Unspecified fragrance blend",
+   "category": "fragrance",
+   "severity": "info",
+   "source": "SRC_EU_1223",
+   "message": "'{items}' is a blend whose components are not itemised (apart from regulated allergens), so it may contain substances you react to."
+  },
+  {
+   "id": "R12",
+   "type": "notice",
+   "title": "Essential oil",
+   "category": "essential_oil",
+   "severity": "info",
+   "source": "SRC_EU_1223",
+   "message": "{items} is an essential oil; these naturally contain fragrance allergens such as linalool and limonene."
+  },
+  {
+   "id": "R20",
+   "type": "user_allergy",
+   "title": "Matches your declared allergy",
+   "severity": "high",
+   "source": "USER_PROFILE",
+   "message": "You listed '{term}' as an allergy and this product lists {items}."
+  },
+  {
+   "id": "P1",
+   "type": "profile",
+   "title": "Fragrance and sensitive skin",
+   "when": [
+    "skin:sensitive",
+    "condition:eczema",
+    "condition:rosacea"
+   ],
+   "categories": [
+    "fragrance",
+    "eu_allergen",
+    "essential_oil"
+   ],
+   "severity": "caution",
+   "source": "SRC_AAD",
+   "message": "You indicated sensitive or reactive skin. {items} is a fragrance-related ingredient, a common trigger of irritation; consider patch testing or avoiding."
+  },
+  {
+   "id": "P2",
+   "type": "profile",
+   "title": "Strong active and sensitive skin",
+   "when": [
+    "skin:sensitive",
+    "condition:eczema",
+    "condition:rosacea"
+   ],
+   "categories": [
+    "retinoid",
+    "aha",
+    "bha",
+    "benzoyl_peroxide"
+   ],
+   "severity": "caution",
+   "source": "SRC_AAD",
+   "message": "You indicated sensitive or reactive skin. {items} is a strong active that may irritate; introduce slowly and patch test."
+  },
+  {
+   "id": "P3",
+   "type": "profile",
+   "title": "Retinoid and pregnancy",
+   "when": [
+    "condition:pregnant"
+   ],
+   "categories": [
+    "retinoid"
+   ],
+   "severity": "caution",
+   "source": "SRC_ACOG",
+   "message": "You indicated pregnancy or breastfeeding. Many clinicians advise avoiding retinoids such as {items}; check with your doctor or midwife."
+  },
+  {
+   "id": "P4",
+   "type": "profile",
+   "title": "Drying alcohol and dry skin",
+   "when": [
+    "skin:dry"
+   ],
+   "categories": [
+    "alcohol_drying"
+   ],
+   "severity": "info",
+   "source": "SRC_COSING",
+   "message": "You indicated dry skin. {items} can feel drying for some people."
+  }
+ ]
+}

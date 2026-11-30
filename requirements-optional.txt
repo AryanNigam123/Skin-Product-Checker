@@ -1,0 +1,2 @@
+# Optional: better semantic search (set EMBEDDER=sbert). Adds ~2 GB (PyTorch) to the Docker image.
+sentence-transformers>=3

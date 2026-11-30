@@ -1,0 +1,197 @@
+[
+ {
+  "id": "N_RET_ACID",
+  "title": "Retinoids with exfoliating acids",
+  "rules": [
+   "R1",
+   "R2"
+  ],
+  "categories": [
+   "retinoid",
+   "aha",
+   "bha"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "Using a retinoid in the same routine as an exfoliating acid (AHA such as glycolic or lactic acid, or BHA such as salicylic acid) is commonly advised against, because together they can increase dryness, peeling and irritation. Many routines alternate them on different nights."
+ },
+ {
+  "id": "N_RET_BPO",
+  "title": "Retinoids with benzoyl peroxide",
+  "rules": [
+   "R3"
+  ],
+  "categories": [
+   "retinoid",
+   "benzoyl_peroxide"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD_ACNE",
+  "text": "Benzoyl peroxide and retinoids are both drying. Benzoyl peroxide can also degrade some retinoids such as tretinoin, so they are often applied at different times of day. Adapalene is generally reported to be compatible; product instructions or a dermatologist can confirm which pairing suits you."
+ },
+ {
+  "id": "N_AHA_BHA",
+  "title": "Combining multiple exfoliating acids",
+  "rules": [
+   "R4"
+  ],
+  "categories": [
+   "aha",
+   "bha"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "Layering more than one exfoliating acid in the same routine can over-exfoliate the skin, leading to redness, stinging and a weakened barrier. Using one at a time is the usual advice."
+ },
+ {
+  "id": "N_BPO_LAA",
+  "title": "Benzoyl peroxide with L-ascorbic acid",
+  "rules": [
+   "R5"
+  ],
+  "categories": [
+   "benzoyl_peroxide",
+   "ascorbic_acid"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD_ACNE",
+  "text": "Benzoyl peroxide is an oxidiser and can break down L-ascorbic acid (pure vitamin C), reducing its effect. They are usually used at different times of day."
+ },
+ {
+  "id": "N_NIA_LAA",
+  "title": "Niacinamide with vitamin C (contested)",
+  "rules": [
+   "R6"
+  ],
+  "categories": [
+   "niacinamide",
+   "ascorbic_acid"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "Advice to avoid niacinamide with L-ascorbic acid is contested; many sources now consider the pairing fine for most people. It is listed here for completeness. If your skin stings or flushes, separate them."
+ },
+ {
+  "id": "N_RET_LAA",
+  "title": "Retinoids with L-ascorbic acid",
+  "rules": [
+   "R7"
+  ],
+  "categories": [
+   "retinoid",
+   "ascorbic_acid"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "Vitamin C is often used in the morning and a retinoid at night, partly to limit irritation. This is a convention rather than a strict rule, and advice varies."
+ },
+ {
+  "id": "N_ALLERGEN",
+  "title": "EU fragrance allergen labelling",
+  "rules": [
+   "R10"
+  ],
+  "categories": [
+   "eu_allergen"
+  ],
+  "ingredients": [],
+  "source": "SRC_EU_2023_1545",
+  "text": "EU rules require certain fragrance substances to be named on the label when above 0.001% in leave-on or 0.01% in rinse-off products. The original list had 26 substances; Regulation (EU) 2023/1545 extends the list to many more. This tool currently checks the original 26."
+ },
+ {
+  "id": "N_HIDDEN_FRAG",
+  "title": "What 'Parfum' can hide",
+  "rules": [
+   "R11"
+  ],
+  "categories": [
+   "fragrance"
+  ],
+  "ingredients": [
+   "parfum"
+  ],
+  "source": "SRC_EU_1223",
+  "text": "'Parfum' or 'Fragrance' stands for a blend of many substances. Only regulated allergens above the threshold must be named separately, so the remaining components are not itemised. If you react to fragrance, a bare 'Parfum' entry is worth treating cautiously."
+ },
+ {
+  "id": "N_ESS_OIL",
+  "title": "Essential oils and fragrance allergens",
+  "rules": [
+   "R12"
+  ],
+  "categories": [
+   "essential_oil"
+  ],
+  "ingredients": [],
+  "source": "SRC_EU_1223",
+  "text": "Essential oils are natural fragrance mixtures that contain substances such as linalool, limonene and geraniol, which are on the EU allergen list. 'Natural' does not mean low-allergen."
+ },
+ {
+  "id": "N_SENSITIVE",
+  "title": "Strong actives and sensitive skin",
+  "rules": [
+   "P1",
+   "P2"
+  ],
+  "categories": [
+   "retinoid",
+   "aha",
+   "bha",
+   "benzoyl_peroxide",
+   "fragrance"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "People with sensitive skin, eczema or rosacea are more likely to react to fragrance and to strong actives such as retinoids, exfoliating acids and benzoyl peroxide. Introducing one new product at a time, and patch testing first, is the usual advice."
+ },
+ {
+  "id": "N_PREG",
+  "title": "Retinoids and pregnancy",
+  "rules": [
+   "P3"
+  ],
+  "categories": [
+   "retinoid"
+  ],
+  "ingredients": [],
+  "source": "SRC_ACOG",
+  "text": "Oral retinoids are known to cause birth defects, and guidance on topical retinoids varies. Many clinicians advise avoiding retinoids during pregnancy and often while breastfeeding. Ask your doctor or midwife."
+ },
+ {
+  "id": "N_DRY",
+  "title": "Drying alcohols and dry skin",
+  "rules": [
+   "P4"
+  ],
+  "categories": [
+   "alcohol_drying"
+  ],
+  "ingredients": [],
+  "source": "SRC_COSING",
+  "text": "Denatured alcohol and similar volatile alcohols can feel drying or stinging on dry skin, especially high in the ingredient list. Fatty alcohols such as cetyl or cetearyl alcohol are different and are generally moisturising."
+ },
+ {
+  "id": "N_PATCH",
+  "title": "Patch testing",
+  "rules": [
+   "R20"
+  ],
+  "categories": [],
+  "ingredients": [],
+  "source": "SRC_FDA",
+  "text": "Patch testing a new product on a small area of skin for a few days before full use can help reveal an allergic reaction. People with known allergies or skin conditions should ask a dermatologist."
+ },
+ {
+  "id": "N_PHOTO",
+  "title": "Sun sensitivity with retinoids and acids",
+  "rules": [],
+  "categories": [
+   "retinoid",
+   "aha",
+   "bha"
+  ],
+  "ingredients": [],
+  "source": "SRC_AAD",
+  "text": "Retinoids and exfoliating acids can make skin more sensitive to the sun, so daily broad-spectrum sunscreen is usually advised alongside them."
+ }
+]

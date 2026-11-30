@@ -1,0 +1,21 @@
+{
+  "_readme": "Replace these 4 SYNTHETIC sample cases with your 30 real labels. For each: photo the label into eval/images/, type the true ingredient list into truth_text, run `python -m eval.evaluate --suggest` to see current matches, then hand-correct truth_ids (one canonical id per ingredient, null if not in the database) and expected_flags (rule ids you expect for the profile).",
+  "cases": [
+    {"id": "sample_01", "synthetic": true, "image": null,
+     "truth_text": "Aqua, Glycerin, Retinol, Glycolic Acid, Parfum",
+     "truth_ids": ["water", "glycerin", "retinol", "glycolic_acid", "parfum"],
+     "profile": {}, "expected_flags": ["R1", "R11"]},
+    {"id": "sample_02", "synthetic": true, "image": null,
+     "truth_text": "Aqua, Niacinamide, Ascorbic Acid, Linalool, Limonene, Phenoxyethanol",
+     "truth_ids": ["water", "niacinamide", "ascorbic_acid", "linalool", "limonene", "phenoxyethanol"],
+     "profile": {"allergies": ["limonene"]}, "expected_flags": ["R6", "R10", "R20"]},
+    {"id": "sample_03", "synthetic": true, "image": null,
+     "truth_text": "Aqua, Cetearyl Alcohol, Butyrospermum Parkii (Shea) Butter, Coconut Oil",
+     "truth_ids": ["water", "cetearyl_alcohol", "shea_butter", null],
+     "profile": {}, "expected_flags": []},
+    {"id": "sample_04", "synthetic": true, "image": null,
+     "truth_text": "Eau, Glycerine, Salicylic Acid, Retinal, Alcohol Denat.",
+     "truth_ids": ["water", "glycerin", "salicylic_acid", "retinal", "alcohol_denat"],
+     "profile": {"skin_type": "dry"}, "expected_flags": ["R2", "P4"]}
+  ]
+}
