@@ -1,169 +1,258 @@
 # 🧴 AI Skincare Ingredient Checker
 
-Reads an ingredient label from a photo, checks it against your skin profile, and flags listed fragrance
-allergens, actives commonly advised not to be layered, and your own declared allergies, **with a source for every flag**.
+**An AI-powered skincare analysis tool that helps users understand what's inside their skincare products.**
 
-> **Not medical advice.** General information only. See a dermatologist or doctor about allergies, skin conditions or
-> pregnancy, and patch test new products.
+🔗 **Live Demo:** https://skin-appuct-checker-e3nrorkhifvwhkidg4kvxj.streamlit.app/
 
-## How it works
+📂 **GitHub Repository:** [Add your GitHub repository link here]
 
+## 🚀 Overview
+
+AI Skincare Ingredient Checker analyzes skincare product ingredient labels using image recognition, ingredient normalization, rule-based checks, and Retrieval-Augmented Generation (RAG).
+
+Users can upload a product label, paste an ingredient list, or enter a barcode. The system identifies ingredients, compares them against a personalized skin profile, and highlights potential concerns with a verifiable source for every flag.
+
+It can identify:
+- Declared ingredient allergies.
+- Listed fragrance allergens.
+- Actives that are commonly advised not to be layered.
+- Potential ingredient conflicts across multiple products.
+
+**Core design principle: The code decides what gets flagged; the LLM only explains the results.**
+
+Every displayed flag must resolve to a valid source ID. Unsupported flags are automatically removed before the report is generated.
+
+> ⚠️ This project provides general skincare information, not medical advice. Users should consult a qualified dermatologist or doctor regarding allergies, skin conditions, or pregnancy-related concerns. Patch testing is recommended when introducing new products.
+
+## ✨ Key Features
+
+- **Ingredient Recognition:** Extract ingredients from product label photos using vision models or Tesseract OCR.
+- **Smart Ingredient Normalization:** Matches ingredient names using exact matching, aliases, and fuzzy matching.
+- **Personalized Skin Profile:** Checks ingredients against user-declared allergies and skin preferences.
+- **Rule-Based Detection:** Identifies fragrance allergens and commonly advised layering conflicts.
+- **Source-Backed RAG:** Retrieves relevant knowledge and references for every displayed flag.
+- **Product Comparison:** Compare two skincare products and identify potential cross-product layering conflicts.
+- **Weekly Routine Planner:** Uses a backtracking constraint solver to generate routines while respecting configured constraints.
+- **Ask a Question:** Query the curated skincare knowledge base using retrieved, sourced information.
+- **Evaluation Framework:** Measures OCR accuracy, ingredient normalization, flag precision/recall, and source coverage.
+
+## 🏗️ System Architecture
+
+The project follows a hybrid AI + deterministic rule-engine architecture.
+
+```text
+Product Image / Text / Barcode
+             |
+             ▼
+      Ingredient Extraction
+      (Vision LLM / Tesseract)
+             |
+             ▼
+       Text Splitting
+             |
+             ▼
+    Ingredient Normalization
+      Exact → Alias → Fuzzy
+             |
+             ▼
+       Canonical Ingredient IDs
+             |
+       ┌─────┴─────┐
+       ▼           ▼
+  Rule Engine     RAG Pipeline
+  Deterministic   Source Retrieval
+  Flag Detection  Exact ID → Embeddings
+  Source Check    Fallback
+       |           |
+       └─────┬─────┘
+             ▼
+       Validated Flags
+             |
+             ▼
+      LLM Explanation
+      (Template Fallback)
+             |
+             ▼
+     Final Analysis Report
+      Flags + Sources
+       + Disclaimer
 ```
-photo ─▶ vision LLM or Tesseract ─▶ split ─▶ normalise (exact → alias → fuzzy) ─▶ canonical IDs
-                                                                  │
-                                    ┌─────────────────────────────┴───────────────┐
-                                    ▼                                             ▼
-                      rule engine (code decides flags)              RAG: notes for each flag
-                      + source check (no source = dropped)          (exact ID lookup first, embeddings as fallback)
-                                    └──────────────┬──────────────────────────────┘
-                                                   ▼
-                          LLM rewords flags in plain language (or template text if no API key)
-                                                   ▼
-                              report: flags + sources + disclaimer
+
+**Important engineering decision:** The LLM does not independently decide whether an ingredient is harmful or create new warnings. The deterministic rule engine controls flag generation, while the RAG pipeline retrieves supporting references. The LLM only translates validated findings into understandable explanations.
+
+## 🛠️ Tech Stack
+
+| Component | Technology |
+|---|---|
+| Programming Language | Python 3.11+ |
+| User Interface | Streamlit |
+| AI / LLM | Anthropic Claude |
+| Image Understanding | Vision LLM |
+| OCR | Tesseract |
+| RAG | Custom Retrieval Pipeline |
+| Embeddings | Hashing TF-IDF / Sentence Transformers |
+| Data Storage | JSON-based Knowledge Base |
+| Testing | Pytest |
+| Deployment | Streamlit Community Cloud |
+| Containerization | Docker |
+| CI/CD | GitHub Actions |
+
+## 📁 Project Structure
+
+```text
+skincare-checker/
+│
+├── app/
+│   ├── splitter.py
+│   ├── normalizer.py
+│   ├── rules.py
+│   ├── rag.py
+│   ├── explain.py
+│   ├── vision.py
+│   ├── routine.py
+│   ├── pipeline.py
+│   └── cli.py
+│
+├── data/
+│   ├── ingredients.json
+│   ├── rules.json
+│   ├── notes.json
+│   └── sources.json
+│
+├── eval/
+│   ├── evaluate.py
+│   └── dataset.json
+│
+├── tests/
+├── streamlit_app.py
+├── Dockerfile
+├── docker-compose.yml
+├── render.yaml
+├── requirements-dev.txt
+└── .github/workflows/ci.yml
 ```
 
-Design rule: **the code decides what is flagged; the LLM only explains.** It cannot add a flag, and any flag without a
-resolving source ID is removed before display.
+## ⚙️ Run Locally
 
-Features: photo / paste / barcode input · profile-aware checks · side-by-side comparison with cross-product layering
-conflicts · weekly routine planner (backtracking constraint solver) · "ask a question" over sourced notes · evaluation harness.
-
-## Project layout
-
-```
-app/            splitter, normalizer, rules, rag, explain, vision, routine, pipeline, cli
-data/           ingredients.json, rules.json, notes.json, sources.json   (the curated knowledge, edit these)
-eval/           evaluation harness + dataset.json (add your 30 labels here)
-tests/          58 pytest tests
-streamlit_app.py  the UI
-Dockerfile, docker-compose.yml, render.yaml, .github/workflows/ci.yml
-```
-
-## 1. Run it in your IDE (VS Code / PyCharm)
-
-Requires Python 3.11+ and (optional) Tesseract for the OCR reader.
+**Requirements:** Python 3.11+ and optionally Tesseract OCR.
 
 ```bash
-unzip skincare-checker.zip && cd skincare-checker      # or open the folder in your IDE
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd skincare-checker
+
 python -m venv .venv
-source .venv/bin/activate                              # Windows: .venv\Scripts\activate
+
+# Windows
+.venv\Scripts\activate
+
+# Install dependencies
 pip install -r requirements-dev.txt
 
-# optional: Tesseract OCR  (macOS: brew install tesseract | Ubuntu: sudo apt install tesseract-ocr | Windows: UB Mannheim installer)
-cp .env.example .env                                   # Windows: copy .env.example .env
-# edit .env and set ANTHROPIC_API_KEY=... (optional; get one at console.anthropic.com)
-
-pytest -q                                              # 58 tests should pass
-python -m app.cli "Aqua, Retinol, Glycolic Acid, Parfum" --allergy linalool --no-llm
-streamlit run streamlit_app.py                         # opens http://localhost:8501
+# Configure environment
+copy .env.example .env
 ```
 
-* **VS Code:** `Ctrl+Shift+P` → *Python: Select Interpreter* → `.venv`. Testing sidebar → configure **pytest**.
-  Debug Streamlit with a launch config: `"module": "streamlit", "args": ["run", "streamlit_app.py"]`.
-* **PyCharm:** *Settings → Project → Python Interpreter → Add → Existing → `.venv`*. Run configuration: module `streamlit`, parameters `run streamlit_app.py`.
+Add your optional Anthropic API key to `.env`:
 
-**Without an API key** typed/pasted text, OCR (if Tesseract is installed), barcode lookup, rules, routines and sourced
-notes all work. The API key adds the vision-LLM photo reader and plain-language wording.
+```env
+ANTHROPIC_API_KEY=your_api_key
+```
 
-## 2. Run it in Docker
+Run tests:
+
+```bash
+pytest -q
+```
+
+Run the application:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Open: http://localhost:8501
+
+The application also supports a no-API-key mode with text input, OCR (when installed), barcode lookup, rule-based checks, routines, and sourced knowledge retrieval.
+
+## 🐳 Docker Support
+
+The application is containerized for consistent development and deployment.
 
 ```bash
 docker build -t skincare-checker .
-docker run --rm -p 8501:8501 --env-file .env skincare-checker     # http://localhost:8501
-# or
+
+docker run --rm -p 8501:8501 --env-file .env skincare-checker
+```
+
+Alternatively:
+
+```bash
 docker compose up --build
 ```
 
-The image includes Tesseract, runs as a non-root user, has a health check, and honours `$PORT` (needed by most hosts).
+The Docker image includes Tesseract OCR, runs as a non-root user, supports health checks, and respects the configurable PORT environment variable.
 
-## 3. Push to GitHub
+## 🧪 Evaluation & Testing
+
+The project includes an evaluation harness to assess the reliability of ingredient extraction and analysis.
+
+The evaluation framework measures:
+
+- Ingredient extraction precision, recall, and F1.
+- Character Error Rate (CER).
+- Ingredient normalization accuracy.
+- False ingredient matching rate.
+- Flag precision, recall, and F1.
+- Percentage of flags supported by valid sources.
+
+The evaluation workflow supports three modes:
 
 ```bash
-git init
-git add .
-git commit -m "Initial commit: AI Skincare Ingredient Checker"
-git branch -M main
-# create an EMPTY repo named skincare-checker on github.com (no README/license), then:
-git remote add origin https://github.com/YOUR-USERNAME/skincare-checker.git
-git push -u origin main
+python -m eval.evaluate
+python -m eval.evaluate --reader ocr
+python -m eval.evaluate --reader vision
 ```
 
-Check `git status` first: `.env` must NOT be listed (it is in `.gitignore`). The included GitHub Action then runs the
-tests and evaluation on every push and publishes the Docker image to `ghcr.io/YOUR-USERNAME/skincare-checker`
-(repo *Settings → Actions → General → Workflow permissions → Read and write*).
-Also edit `LICENSE` (your name) and `OBF_USER_AGENT` in `.env.example` (your repo URL).
+The included dataset contains four synthetic examples to demonstrate the evaluation format. Additional real-world product labels should be added before reporting meaningful performance metrics.
 
-## 4. Deploy (pick one)
+## 🔐 Reliability & Safety Considerations
 
-**A. Render (Docker, free tier)** (easiest)
-1. render.com → *New → Blueprint* → connect the GitHub repo (it reads `render.yaml`).
-2. Add the secret `ANTHROPIC_API_KEY` in the dashboard (or leave blank to run without AI).
-3. Deploy. You get `https://skincare-checker.onrender.com`. Free instances sleep when idle.
+Building a skincare recommendation tool requires more than simply sending ingredient names to an LLM.
 
-**B. Streamlit Community Cloud** (no Docker)
-1. share.streamlit.io → *New app* → pick the repo, main file `streamlit_app.py`.
-2. *Advanced settings → Secrets*: `ANTHROPIC_API_KEY = "sk-ant-..."`. `packages.txt` installs Tesseract.
+This project incorporates several reliability mechanisms:
 
-**C. Hugging Face Spaces (Docker)**
-1. New Space → SDK **Docker**. Add this header at the top of the Space's README:
-   ```
-   ---
-   title: Skincare Ingredient Checker
-   sdk: docker
-   app_port: 7860
-   ---
-   ```
-   and set `PORT=7860` under *Settings → Variables*. Add `ANTHROPIC_API_KEY` under *Secrets*, then push the repo to the Space.
+1. **Deterministic Decisions:** Rules, rather than the LLM, determine which ingredients trigger flags.
+2. **Source Validation:** Every displayed flag must have a resolvable supporting source.
+3. **Unknown Ingredient Handling:** Unrecognized ingredients are reported instead of being incorrectly classified.
+4. **Graceful Fallback:** The application can operate without an external LLM API.
+5. **API Protection:** Session-based limits help control AI API usage.
+6. **Testing:** Automated tests validate normalization, rules, source integrity, and pipeline behavior.
 
-**D. Any VPS / Fly.io / Cloud Run:** run the image from `ghcr.io`, set `ANTHROPIC_API_KEY`, expose `$PORT`.
+## ⚠️ Current Limitations
 
-**Protect your API key on a public site.** The app caps AI calls per session (`MAX_LLM_CALLS_PER_SESSION`), but a public
-app with your key can still be abused. Set a monthly spend limit in the Anthropic console, or deploy without a key.
+- OCR accuracy can decrease with curved packaging, glare, and small text.
+- Ingredients missing from the knowledge base cannot be reliably evaluated.
+- Ingredient concentrations and actual product formulations are not inferred.
+- A generic `Parfum` label does not reveal every fragrance component.
+- Some skincare layering recommendations are debated and are presented cautiously.
+- No detected flag does not guarantee that a product is safe for an individual.
 
-## 5. Evaluate on 30 real labels
+## 🔮 Future Improvements
 
-1. Photograph 30 labels into `eval/images/` (include curved bottles, small print, multilingual labels).
-2. Add one case per label to `eval/dataset.json`: `image`, `truth_text` (typed from the physical pack), `truth_ids`, `profile`, `expected_flags`.
-   `python -m eval.evaluate --suggest` prints current matches so you only have to correct them.
-   `python -m scripts.fetch_off_labels <barcodes>` drafts cases from Open Beauty Facts (verify against the pack: it is crowdsourced).
-3. Run:
-   ```bash
-   python -m eval.evaluate                    # normalisation + flags from truth text
-   python -m eval.evaluate --reader ocr       # Tesseract baseline on the photos
-   python -m eval.evaluate --reader vision    # vision LLM on the photos
-   ```
-   Metrics: reading precision/recall/F1 and character error rate, normalisation accuracy (and false-match rate on
-   ingredients not in the database), flag precision/recall/F1, and % of flags with a valid source (must be 100%).
-   Write up the OCR-vs-vision comparison and the failure cases for your report.
+- Expand the ingredient database with verified scientific and regulatory references.
+- Evaluate against 30+ real-world product labels.
+- Improve multilingual ingredient recognition.
+- Enhance ingredient matching and retrieval accuracy.
+- Add more personalized skincare routine constraints.
+- Improve product comparison and ingredient interaction coverage.
+- Dockerize and expand deployment options.
 
-The 4 cases shipped in `dataset.json` are **synthetic samples** that show the format; do not report their scores.
+## 🌐 Try the Application
 
-## 6. Before you publish this for other people: review the data
+**Live Demo:** https://skin-appuct-checker-e3nrorkhifvwhkidg4kvxj.streamlit.app/
 
-`data/` contains starter content, written in cautious wording ("commonly advised", "may irritate"):
+Explore the application by uploading a skincare product label, entering an ingredient list, or comparing products.
 
-* **Verify every source.** Source links point to landing pages (AAD, ACOG, FDA, CosIng, EUR-Lex). Open the relevant page,
-  confirm it supports the note, and replace the URL with the exact page. `sources.json` marks which are `reviewed`.
-* **Fragrance allergens:** the 26 original EU allergens are included. Regulation (EU) 2023/1545 extends the list to many more; add them to `ingredients.json` with category `eu_allergen`.
-* **Add ingredients** by editing `data/ingredients.json` (`id`, `inci`, `aliases`, `categories`, `function`, `note`, `source`). Add a rule in `data/rules.json`. `pytest` runs `KnowledgeBase.validate()` to catch broken sources, duplicate aliases and unused categories.
-* Some "don't layer" advice is contested (the niacinamide + vitamin C rule is shown as info for that reason).
+---
 
-## Known limitations
-
-* Photo reading is the weakest link: curved packaging, glare and tiny print cause misses. The text box lets users correct the transcription before analysis; use it.
-* Ingredients not in the database are listed as "not recognised" and are not checked.
-* Order and concentration matter in reality but labels rarely give concentrations; the tool does not estimate them.
-* A bare "Parfum" can hide allergens; the tool flags that but cannot know what is inside.
-* Default embeddings are a lightweight hashing TF-IDF (no downloads). Set `EMBEDDER=sbert` and `pip install -r requirements-optional.txt` for sentence-transformers.
-* Not a medical device. No flag means "nothing in this database matched", not "safe".
-
-## Configuration (`.env`)
-
-| Variable | Default | Purpose |
-|---|---|---|
-| `ANTHROPIC_API_KEY` | empty | Enables vision reader + AI wording |
-| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | Model for vision/explanations |
-| `FUZZY_THRESHOLD` | `87` | Fuzzy match cutoff (0-100) |
-| `EMBEDDER` | `hashing` | `hashing` or `sbert` |
-| `MAX_LLM_CALLS_PER_SESSION` | `20` | Per-visitor cap on AI calls |
-| `DATA_DIR` | `./data` | Alternative knowledge folder |
+*Built to explore the intersection of AI, RAG, computer vision, deterministic rule engines, and reliable user-facing applications.*
